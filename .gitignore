@@ -1,0 +1,16 @@
+# This repo is public, so everything is ignored unless it's listed here.
+# To publish a new page or file, add a line for it.
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!privacy/
+!privacy/index.html
+!assets/
+!assets/style.css
+!assets/icon.png
+!assets/Chewy.ttf
+!assets/Chewy-Apache.txt
+!assets/Nunito.ttf
+!assets/Nunito-OFL.txt

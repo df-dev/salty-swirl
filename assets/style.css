@@ -1,0 +1,26 @@
+@font-face { font-family: Chewy; src: url(Chewy.ttf); font-display: swap; }
+@font-face { font-family: Nunito; src: url(Nunito.ttf); font-weight: 200 1000; font-display: swap; }
+:root { color-scheme: light dark; --wall: #c5f3e6; --ink: #16302a; --berry: #b3204f; --card: #fff; }
+@media (prefers-color-scheme: dark) { :root { --wall: #0f2521; --ink: #eaf6f0; --berry: #ff9db9; --card: #25322f; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--wall); color: var(--ink); font: 1.0625rem/1.6 Nunito, system-ui, sans-serif; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; }
+header a { font-weight: 800; }
+.brand { font: 1.6rem Chewy, cursive; text-decoration: none; margin-right: auto; color: var(--ink); }
+main { padding-block: 0; }
+h1, h2 { font-family: Chewy, cursive; font-weight: 400; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: 2.4rem; margin: .5rem 0 1rem; }
+h2 { font-size: 1.5rem; margin: 2rem 0 .5rem; }
+p, ul { margin: .5rem 0 1rem; }
+ul { padding-left: 1.3rem; }
+li { margin: .35rem 0; }
+a { color: var(--berry); overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; border-radius: 4px; }
+.card { background: var(--card); border-radius: 1.25rem; padding: 1.5rem; }
+.card > h2:first-child { margin-top: 0; }
+.hero { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; margin-bottom: 1.5rem; }
+.hero img { width: 8rem; height: 8rem; border-radius: 1.8rem; }
+.hero div { flex: 1 1 16rem; }
+.hero h1 { margin: 0 0 .5rem; }
+.hero p { margin: 0; }
