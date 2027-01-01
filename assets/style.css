@@ -24,3 +24,5 @@ a:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; border-r
 .hero div { flex: 1 1 16rem; }
 .hero h1 { margin: 0 0 .5rem; }
 .hero p { margin: 0; }
+.maker { margin-top: 2rem; text-align: center; }
+.maker img { width: 10rem; height: auto; }
